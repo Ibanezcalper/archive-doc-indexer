@@ -1,0 +1,20 @@
+# Archivos y carpetas de entrada (archivos comprimidos y pesados)
+docs/
+docs*/
+*.rar
+*.part*.rar
+*.zip
+*.7z
+
+# Resultados y reportes generados
+resultado/
+*.xlsx
+*.xls
+
+# Archivos temporales y de depuración
+.temp_inspect/
+__pycache__/
+codigo/__pycache__/
+*.py[cod]
+*$py.class
+*.log
